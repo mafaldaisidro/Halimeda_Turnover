@@ -1,5 +1,3 @@
-setwd("C:/Users/isidrom/Desktop/PhD/Halimeda_Enrichment/Stats/For paper submition")
-
 #---------Libraries used----------------
 library(ggplot2)
 library(extrafont)
